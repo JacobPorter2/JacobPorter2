@@ -32,7 +32,7 @@
 <!-- top langs hide=java / exclude_repos--> 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JacobPorter2&theme=github_dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=torvalds&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
